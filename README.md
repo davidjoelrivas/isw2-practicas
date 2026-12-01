@@ -19,3 +19,8 @@ Alumno: David Joel Rivas Ortega
 - Nota de correcciones al borrador asistido por IA incluida en ese mismo archivo.
 - Pendiente: verificar visualmente el renderizado de ambos diagramas en GitHub.
 - **Token de propiedad (Fase 0): `LEARN-CAP-00A9235F`**.
+
+## Practica 7 - Tu primer ADR
+
+- [ADR-001: Arquitectura del sistema de boletos](practica-7/adr-001-arquitectura.md)
+- Tres opciones evaluadas, atributos de calidad, trade-offs y diagrama Mermaid.
