@@ -24,3 +24,11 @@ Alumno: David Joel Rivas Ortega
 
 - [ADR-001: Arquitectura del sistema de boletos](practica-7/adr-001-arquitectura.md)
 - Tres opciones evaluadas, atributos de calidad, trade-offs y diagrama Mermaid.
+
+## Practica 8 - DevOps y CI/CD
+
+[![CI](https://github.com/davidjoelrivas/isw2-practicas/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/davidjoelrivas/isw2-practicas/actions)
+
+- [Evidencia de la practica 8](practica-8/evidencia.md)
+- [Pipeline CI](.github/workflows/ci.yml)
+- [Sitio publico](https://davidjoelrivas.github.io/isw2-practicas/)

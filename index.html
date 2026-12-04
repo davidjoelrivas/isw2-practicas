@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portafolio de Ingenieria de Software II">
+<title>ISW2 | Portafolio de practicas</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0f172a;color:#e2e8f0;font-family:system-ui,sans-serif}
+main{max-width:950px;margin:auto;padding:50px 24px}
+h1{color:#38bdf8}
+p{line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:30px}
+.card{padding:24px;background:#1e293b;border:1px solid #334155;border-radius:12px;color:#e2e8f0;text-decoration:none}
+.card:hover{border-color:#38bdf8;background:#263449}
+footer{margin-top:40px;color:#94a3b8}
+</style>
+</head>
+<body>
+<main>
+<p>PORTAFOLIO ACADEMICO</p>
+<h1>Ingenieria de Software II</h1>
+<p>David Joel Rivas Ortega</p>
+<p>Desarrollo de software, testing, arquitectura y DevOps.</p>
+
+<a href="https://github.com/davidjoelrivas/isw2-practicas/actions">
+<img src="https://github.com/davidjoelrivas/isw2-practicas/actions/workflows/ci.yml/badge.svg?branch=main" alt="Estado del pipeline CI">
+</a>
+
+<div class="grid" id="practicas"></div>
+
+<footer>Ingenieria de Software II - 2026</footer>
+</main>
+
+<script>
+const temas = [
+"Refactorizacion",
+"Git y colaboracion",
+"Principios SOLID",
+"Testing automatizado",
+"Calidad de codigo",
+"Arquitectura C4",
+"Decisiones arquitectonicas",
+"DevOps y CI/CD"
+];
+
+temas.forEach((tema, i) => {
+    const enlace = document.createElement("a");
+    enlace.className = "card";
+    enlace.href = "https://github.com/davidjoelrivas/isw2-practicas/tree/main/practica-" + (i + 1);
+    enlace.textContent = "Practica " + (i + 1) + " - " + tema;
+    document.getElementById("practicas").appendChild(enlace);
+});
+</script>
+</body>
+</html>
