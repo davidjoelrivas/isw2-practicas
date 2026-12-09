@@ -21,3 +21,6 @@ jobs:
 
       - name: Tests practica 5
         run: node practica-5/enfermo.test.js
+
+      - name: Tests practica 9
+        run: node --test practica-9/fiados.test.js
